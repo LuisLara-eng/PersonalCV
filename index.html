@@ -24,11 +24,11 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <a class="skip" href="#contenido" data-i18n="skip">Saltar al contenido</a>
 
   <header class="topbar">
-    <nav class="nav wrap" aria-label="Principal">
-      <a class="brand" href="#inicio" aria-label="Inicio">
+    <nav class="nav wrap" aria-label="Principal" data-i18n-aria="nav.label">
+      <a class="brand" href="#inicio" aria-label="Inicio" data-i18n-aria="nav.home">
         <span class="brand-mark" aria-hidden="true">LL</span>
         <span class="brand-name">Luis Lara</span>
       </a>
@@ -36,12 +36,15 @@
         <span></span><span></span><span></span>
       </button>
       <ul id="menu" class="menu">
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#ruta">Ruta</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a></li>
+        <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="#stack" data-i18n="nav.stack">Stack</a></li>
+        <li><a href="#ruta" data-i18n="nav.path">Ruta</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
       </ul>
+      <button class="lang-toggle" type="button" aria-label="Idioma: español. Cambiar a inglés" data-i18n-aria="lang.label">
+        <span data-l="es" class="on">ES</span><span data-l="en">EN</span>
+      </button>
       <button class="theme-toggle" type="button" aria-label="Cambiar a modo oscuro">
         <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
@@ -53,32 +56,32 @@
     <!-- HERO -->
     <section id="inicio" class="hero wrap">
       <div class="hero-copy">
-        <p class="eyebrow">Analista de datos <span class="arrow" aria-hidden="true">→</span> Data Engineer / Data Scientist</p>
-        <h1>Diseño soluciones de datos <em>de extremo a extremo</em>: de la ingesta al insight accionable.</h1>
-        <p class="lead">Construyo pipelines, servicios y APIs de datos sobre activos digitales del sector financiero, y uso IA para acelerar el análisis y la toma de decisiones.</p>
-        <p class="lead lead-2">Combino criterio de negocio con ingeniería: no solo muestro qué pasó, explico por qué y qué hacer después.</p>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Analista de datos <span class="arrow" aria-hidden="true">→</span> Data Engineer / Data Scientist</p>
+        <h1 data-i18n="hero.title">Diseño soluciones de datos <em>de extremo a extremo</em>: de la ingesta al insight accionable.</h1>
+        <p class="lead" data-i18n="hero.lead">Construyo pipelines, servicios y APIs de datos sobre activos digitales del sector financiero, y uso IA para acelerar el análisis y la toma de decisiones.</p>
+        <p class="lead lead-2" data-i18n="hero.lead2">Combino criterio de negocio con ingeniería: no solo muestro qué pasó, explico por qué y qué hacer después.</p>
         <div class="cta">
-          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn-primary" href="#proyectos" data-i18n="hero.cta">Ver proyectos</a>
           <a class="btn" data-link="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
 
-      <aside class="hero-panel" aria-label="Resumen del perfil">
+      <aside class="hero-panel" aria-label="Resumen del perfil" data-i18n-aria="panel.label">
         <div class="panel-head">
           <span class="dot" aria-hidden="true"></span>
-          <span class="mono">perfil.resumen()</span>
+          <span class="mono" data-i18n="panel.fn">perfil.resumen()</span>
         </div>
         <dl class="kpis">
-          <div class="kpi"><dt>Casos de estudio</dt><dd>9</dd></div>
-          <div class="kpi"><dt>Disciplinas</dt><dd>4</dd></div>
-          <div class="kpi kpi-wide"><dt>Enfoque</dt><dd class="kpi-text">Ingesta → Modelo → API → Decisión</dd></div>
+          <div class="kpi"><dt data-i18n="kpi.cases">Casos de estudio</dt><dd>9</dd></div>
+          <div class="kpi"><dt data-i18n="kpi.disc">Disciplinas</dt><dd>4</dd></div>
+          <div class="kpi kpi-wide"><dt data-i18n="kpi.focus">Enfoque</dt><dd class="kpi-text" data-i18n="kpi.focusVal">Ingesta → Modelo → API → Decisión</dd></div>
         </dl>
-        <div class="flow" role="img" aria-label="Flujo de trabajo: fuentes, ingesta, lakehouse, servicio o API, decisión">
-          <span>Fuentes</span><i></i><span>Ingesta</span><i></i><span>Lakehouse</span><i></i><span>API</span><i></i><span class="hl">Decisión</span>
+        <div class="flow" role="img" data-i18n-aria="flow.label" aria-label="Flujo de trabajo: fuentes, ingesta, lakehouse, servicio o API, decisión">
+          <span data-i18n="flow.src">Fuentes</span><i></i><span data-i18n="flow.ing">Ingesta</span><i></i><span>Lakehouse</span><i></i><span>API</span><i></i><span class="hl" data-i18n="flow.dec">Decisión</span>
         </div>
         <div class="spark-wrap">
-          <div class="spark-label"><span>Alcance técnico por etapa</span><span class="mono muted">análisis → ingeniería → IA</span></div>
-          <svg id="hero-spark" class="spark" viewBox="0 0 300 64" role="img" aria-label="Línea ascendente que representa la evolución del perfil de análisis a ingeniería e IA"></svg>
+          <div class="spark-label"><span data-i18n="spark.title">Alcance técnico por etapa</span><span class="mono muted" data-i18n="spark.sub">análisis → ingeniería → IA</span></div>
+          <svg id="hero-spark" class="spark" viewBox="0 0 300 64" role="img" data-i18n-aria="spark.label" aria-label="Línea ascendente que representa la evolución del perfil de análisis a ingeniería e IA"></svg>
         </div>
       </aside>
     </section>
@@ -86,30 +89,30 @@
     <!-- SOBRE MÍ -->
     <section id="sobre-mi" class="section wrap">
       <header class="section-head">
-        <p class="kicker mono">01 · Sobre mí</p>
-        <h2>Negocio, datos e IA en el mismo lugar</h2>
+        <p class="kicker mono" data-i18n="about.kicker">01 · Sobre mí</p>
+        <h2 data-i18n="about.title">Negocio, datos e IA en el mismo lugar</h2>
       </header>
       <div class="about">
         <div class="about-text">
-          <p>Soy analista de datos en el área de <strong>activos digitales</strong> de una AFP líder en Colombia (pensiones y cesantías). Mi trabajo diario es entender cómo los clientes usan los portales y apps, dónde fallan los procesos y qué hacer al respecto.</p>
-          <p>Soy <strong>tecnólogo en sistemas</strong> y avanzo en la profesional de <strong>Ingeniería de Software</strong>. Ese recorrido me llevó del dashboard a la ingeniería: hoy diseño pipelines en Azure, modelo datos en Databricks y construyo servicios que otros equipos consumen.</p>
-          <p>Mi meta es consolidar un perfil híbrido <strong>Data Engineer / Data Scientist</strong> que lidere proyectos de alto valor: APIs, servicios de datos y mejoras sobre los activos digitales, con la IA como multiplicador.</p>
+          <p data-i18n="about.p1">Soy analista de datos en el área de <strong>activos digitales</strong> de una AFP líder en Colombia (pensiones y cesantías). Mi trabajo diario es entender cómo los clientes usan los portales y apps, dónde fallan los procesos y qué hacer al respecto.</p>
+          <p data-i18n="about.p2">Soy <strong>tecnólogo en sistemas</strong> y avanzo en la profesional de <strong>Ingeniería de Software</strong>. Ese recorrido me llevó del dashboard a la ingeniería: hoy diseño pipelines en Azure, modelo datos en Databricks y construyo servicios que otros equipos consumen.</p>
+          <p data-i18n="about.p3">Mi meta es consolidar un perfil híbrido <strong>Data Engineer / Data Scientist</strong> que lidere proyectos de alto valor: APIs, servicios de datos y mejoras sobre los activos digitales, con la IA como multiplicador.</p>
         </div>
-        <ul class="pillars" aria-label="Por qué combino negocio, datos e IA">
+        <ul class="pillars" aria-label="Por qué combino negocio, datos e IA" data-i18n-aria="pillars.label">
           <li>
             <span class="pill-num mono">A</span>
-            <h3>Pregunta de negocio primero</h3>
-            <p>Cada tablero o modelo nace de una decisión concreta que alguien necesita tomar.</p>
+            <h3 data-i18n="pA.t">Pregunta de negocio primero</h3>
+            <p data-i18n="pA.d">Cada tablero o modelo nace de una decisión concreta que alguien necesita tomar.</p>
           </li>
           <li>
             <span class="pill-num mono">B</span>
-            <h3>Ingeniería que escala</h3>
-            <p>Pipelines reproducibles, secretos en Key Vault, capas bronze/silver/gold y APIs en lugar de extracciones manuales.</p>
+            <h3 data-i18n="pB.t">Ingeniería que escala</h3>
+            <p data-i18n="pB.d">Pipelines reproducibles, secretos en Key Vault, capas bronze/silver/gold y APIs en lugar de extracciones manuales.</p>
           </li>
           <li>
             <span class="pill-num mono">C</span>
-            <h3>IA con evaluación</h3>
-            <p>Agentes y asistentes medidos con benchmarks propios, no solo demos que “se ven bien”.</p>
+            <h3 data-i18n="pC.t">IA con evaluación</h3>
+            <p data-i18n="pC.d">Agentes y asistentes medidos con benchmarks propios, no solo demos que “se ven bien”.</p>
           </li>
         </ul>
       </div>
@@ -118,16 +121,16 @@
     <!-- PROYECTOS -->
     <section id="proyectos" class="section wrap">
       <header class="section-head">
-        <p class="kicker mono">02 · Proyectos destacados</p>
-        <h2>Casos de estudio</h2>
-        <p class="section-sub">Los proyectos empresariales están anonimizados: los gráficos usan <strong>datos sintéticos</strong> que reproducen la forma del problema, nunca cifras reales.</p>
+        <p class="kicker mono" data-i18n="proj.kicker">02 · Proyectos destacados</p>
+        <h2 data-i18n="proj.title">Casos de estudio</h2>
+        <p class="section-sub" data-i18n="proj.sub">Los proyectos empresariales están anonimizados: los gráficos usan <strong>datos sintéticos</strong> que reproducen la forma del problema, nunca cifras reales.</p>
       </header>
-      <div class="filters" role="toolbar" aria-label="Filtrar proyectos por categoría">
-        <button type="button" class="chip" data-filter="todos" aria-pressed="true">Todos <span class="count"></span></button>
-        <button type="button" class="chip" data-filter="analitica" aria-pressed="false">Analítica <span class="count"></span></button>
-        <button type="button" class="chip" data-filter="ingenieria" aria-pressed="false">Ingeniería de datos <span class="count"></span></button>
-        <button type="button" class="chip" data-filter="ciencia" aria-pressed="false">Ciencia de datos <span class="count"></span></button>
-        <button type="button" class="chip" data-filter="ia" aria-pressed="false">IA <span class="count"></span></button>
+      <div class="filters" role="toolbar" aria-label="Filtrar proyectos por categoría" data-i18n-aria="filter.label">
+        <button type="button" class="chip" data-filter="todos" aria-pressed="true"><span class="chip-l">Todos</span> <span class="count"></span></button>
+        <button type="button" class="chip" data-filter="analitica" aria-pressed="false"><span class="chip-l">Analítica</span> <span class="count"></span></button>
+        <button type="button" class="chip" data-filter="ingenieria" aria-pressed="false"><span class="chip-l">Ingeniería de datos</span> <span class="count"></span></button>
+        <button type="button" class="chip" data-filter="ciencia" aria-pressed="false"><span class="chip-l">Ciencia de datos</span> <span class="count"></span></button>
+        <button type="button" class="chip" data-filter="ia" aria-pressed="false"><span class="chip-l">IA</span> <span class="count"></span></button>
       </div>
       <p class="sr-only" aria-live="polite" id="filter-status"></p>
       <ul class="cards" id="cards"></ul>
@@ -136,8 +139,8 @@
     <!-- STACK -->
     <section id="stack" class="section wrap">
       <header class="section-head">
-        <p class="kicker mono">03 · Stack técnico</p>
-        <h2>Herramientas por capa</h2>
+        <p class="kicker mono" data-i18n="stack.kicker">03 · Stack técnico</p>
+        <h2 data-i18n="stack.title">Herramientas por capa</h2>
       </header>
       <div class="stack" id="stack-grid"></div>
     </section>
@@ -145,8 +148,8 @@
     <!-- RUTA -->
     <section id="ruta" class="section wrap">
       <header class="section-head">
-        <p class="kicker mono">04 · Ruta de crecimiento</p>
-        <h2>De dónde vengo y hacia dónde voy</h2>
+        <p class="kicker mono" data-i18n="path.kicker">04 · Ruta de crecimiento</p>
+        <h2 data-i18n="path.title">De dónde vengo y hacia dónde voy</h2>
       </header>
       <ol class="timeline" id="timeline"></ol>
     </section>
@@ -155,13 +158,13 @@
     <section id="contacto" class="section wrap">
       <div class="contact">
         <div>
-          <p class="kicker mono">05 · Contacto</p>
-          <h2>¿Hablamos de datos?</h2>
-          <p class="section-sub">Abierto a conversaciones sobre ingeniería de datos, APIs de datos, analítica de producto digital e IA aplicada.</p>
-          <a class="btn btn-primary btn-lg" id="mailto" href="#">Escríbeme un correo</a>
+          <p class="kicker mono" data-i18n="contact.kicker">05 · Contacto</p>
+          <h2 data-i18n="contact.title">¿Hablamos de datos?</h2>
+          <p class="section-sub" data-i18n="contact.sub">Abierto a conversaciones sobre ingeniería de datos, APIs de datos, analítica de producto digital e IA aplicada.</p>
+          <a class="btn btn-primary btn-lg" id="mailto" href="#" data-i18n="contact.cta">Escríbeme un correo</a>
         </div>
         <ul class="contact-list">
-          <li><span class="mono muted">correo</span><a data-link="email" href="#"></a></li>
+          <li><span class="mono muted" data-i18n="contact.email">correo</span><a data-link="email" href="#"></a></li>
           <li><span class="mono muted">linkedin</span><a data-link="linkedin" href="#" target="_blank" rel="noopener"></a></li>
         </ul>
       </div>
@@ -169,21 +172,23 @@
   </main>
 
   <footer class="footer wrap">
-    <p>© <span id="year"></span> Luis Lara · Sitio estático hecho a mano con HTML, CSS y JavaScript.</p>
-    <p class="muted">Proyectos empresariales anonimizados; visuales con datos sintéticos.</p>
+    <p>© <span id="year"></span> Luis Lara · <span data-i18n="footer.made">Sitio estático hecho a mano con HTML, CSS y JavaScript.</span></p>
+    <p class="muted" data-i18n="footer.note">Proyectos empresariales anonimizados; visuales con datos sintéticos.</p>
   </footer>
 
   <!-- Modal de caso de estudio -->
   <dialog id="case" class="case" aria-labelledby="case-title">
     <div class="case-inner">
-      <button type="button" class="case-close" aria-label="Cerrar caso de estudio">✕</button>
+      <button type="button" class="case-close" aria-label="Cerrar caso de estudio" data-i18n-aria="case.close">✕</button>
       <div id="case-body"></div>
     </div>
   </dialog>
 
   <div id="tooltip" class="tooltip" role="status" aria-live="polite" hidden></div>
 
+  <script src="js/i18n.js"></script>
   <script src="js/data.js"></script>
+  <script src="js/data.en.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/main.js"></script>
 </body>

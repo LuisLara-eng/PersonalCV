@@ -19,6 +19,8 @@ Hoy todo el contenido vive en un archivo de datos y los gráficos son SVG propio
 index.html        estructura semántica de la página
 css/styles.css    tokens de color (claro/oscuro), layout y componentes
 js/data.js        ← CONTENIDO: enlaces, proyectos, stack y ruta
+js/data.en.js     ← versión en inglés de proyectos, stack y ruta (mismo orden)
+js/i18n.js        textos fijos de la página en español e inglés + botón ES/EN
 js/charts.js      gráficos SVG interactivos y diagramas de arquitectura
 js/main.js        tema, navegación, filtro, modal de casos, contacto
 assets/favicon.svg
@@ -30,6 +32,10 @@ assets/favicon.svg
 2. En `js/charts.js` → `DS_RESULTADOS`: reemplaza las métricas ilustrativas del proyecto 8 por las reales y pon `ilustrativo: false`. Los nombres de los segmentos también.
 3. Revisa los niveles del stack (`STACK` en `data.js`): son una propuesta.
 4. Revisa los textos de impacto: están en términos cualitativos para no exponer cifras.
+
+## Idiomas
+
+El botón **ES / EN** de la barra superior cambia todo el sitio (textos, casos y gráficos) y recuerda la elección. Al agregar o editar un proyecto en `data.js`, actualiza también su versión en `data.en.js`.
 
 ## Probar en local
 
