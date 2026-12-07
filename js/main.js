@@ -45,7 +45,7 @@
   tbtn.addEventListener('click', function () {
     var th = document.documentElement.dataset.theme === 'oscuro' ? 'claro' : 'oscuro';
     document.documentElement.dataset.theme = th;
-    localStorage.setItem('tema', th);
+    window.store.set('tema', th);
     syncThemeLabel();
   });
 
@@ -239,7 +239,7 @@
   }
   $('.lang-toggle').addEventListener('click', function () {
     window.LANG = window.LANG === 'es' ? 'en' : 'es';
-    localStorage.setItem('idioma', window.LANG);
+    window.store.set('idioma', window.LANG);
     window.CHARTS.untip();
     renderAll();
   });

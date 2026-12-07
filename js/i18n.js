@@ -6,7 +6,12 @@
    ========================================================= */
 (function () {
   'use strict';
-  var saved = localStorage.getItem('idioma');
+  // Algunos navegadores (modo privado, navegadores dentro de apps) bloquean localStorage.
+  window.store = {
+    get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* sin persistencia */ } }
+  };
+  var saved = window.store.get('idioma');
   var nav = (navigator.language || 'es').toLowerCase();
   window.LANG = saved === 'es' || saved === 'en' ? saved : (nav.indexOf('es') === 0 ? 'es' : 'en');
   document.documentElement.lang = window.LANG;
